@@ -1,8 +1,65 @@
-body {
-    font-family: Arial, sans-serif;
-    text-align: center;
+body{
+    margin:0;
+    font-family:Segoe UI;
+    background:#07111f;
+    color:white;
 }
 
-h1 {
-    color: blue;
+.container{
+    width:90%;
+    margin:auto;
+    padding:30px;
+}
+
+.topbar{
+    background:#16243f;
+    padding:10px;
+    border-radius:10px;
+}
+
+.alert{
+    margin-top:20px;
+    background:#1b2231;
+    padding:20px;
+    border-radius:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+button{
+    background:#3b82f6;
+    border:none;
+    color:white;
+    padding:12px 20px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.hero{
+    margin-top:30px;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.info{
+    margin-top:20px;
+    background:#182434;
+    padding:20px;
+    border-radius:15px;
+}
+
+.card{
+    margin-top:20px;
+    background:#182434;
+    padding:25px;
+    border-radius:20px;
+}
+
+.card a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
 }
